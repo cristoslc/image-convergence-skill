@@ -1,5 +1,7 @@
 # AGENTS.md — image-convergence-skill
 
+This file is this project's agent charter, the per-project twin of the global agents constitution; the two-layer naming is ruled 2026-12-29 (`dl-20261229T155736-2563`) and defined in `~/.agents/agents-md-detail/new-project-scaffolding.md`.
+
 This project holds the `image-convergence` agent skill: review a generated image for compliance with its original prompt, then iterate prompt + generation autonomously to convergence or the attempt cap. Read `PURPOSE.md` for the one-paragraph intent.
 
 ## Scope guard (project-defining constraint)
